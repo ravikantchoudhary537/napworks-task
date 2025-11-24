@@ -1,6 +1,7 @@
 import bcrypt from "bcrypt";
 import User from "../models/User.js";
 import logger from "../config/logger.js";
+import jwt from "jsonwebtoken";
 
 export const signup = async (req, res) => {
   try {
